@@ -6,7 +6,7 @@ const getDockerRegistry = () => {
   }
 
   if (isChinaUser()) {
-    return 'registry.cn-beijing.aliyuncs.com';
+    return 'cap-demo-public-registry.cn-hangzhou.cr.aliyuncs.com';
   }
 
   return 'registry.hub.docker.com';
